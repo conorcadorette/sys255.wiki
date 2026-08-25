@@ -1,0 +1,2 @@
+**Crucial Terms**
+* Gateway - This is what separates the LAN from the WAN, all traffic from the LAN is routed through the gateway, which has an address for the LAN, and for the WAN. Example: Network 10.0.1.0 is the LAN, network 10.0.2.0 is the WAN, the gateway would allow traffic to go through the 10.0.1.0 address go to 10.0.2.0. Because the 10.0.1.0 network is separated from the other, the 10.0.1.0 network can have IP addresses that are internal, meaning other networks can have the same IPs as long as they are on a different network.
