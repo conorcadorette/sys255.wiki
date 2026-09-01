@@ -4,3 +4,5 @@ NON-SPECIFIC ORDER
 3. Host Name
 4. Local account
 5. Local admin group for new account
+
+THEN SNAPSHOT
