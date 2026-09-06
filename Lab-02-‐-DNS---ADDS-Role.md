@@ -4,6 +4,8 @@ _**Message for professor:** As you still haven't graded the first assignment, I'
 * Active Directory - Microsoft's own domain management service, it allows a singular (or few) computers to be able to set specific rules for a domain and thus allows easier administration. This can also be done to allow certain computers to access certain directories or certain users to log on to multiple domain computers with the same exact permissions (using OneDrive/email logins).
 * DNS - Domain Name System, allows an easy to read name such as google.com to be translated into something a computer can understand such as an IPv4 address so that a human doesn't have to remember a bunch of random numbers.
 * Domain - An all-in-one database of every single device, user, or other application within an organization's network which allows them to share resources and set certain permissions.
+* Loopback address - An address for 127.0.0.1, this loops back to itself hence the name loopback address.
+
 **Tips and Tricks**
 * Always ensure to use an internal DNS server whenever possible, this allows you to block off certain websites or only use the websites you approve, making your job considerably easier.
   * This internal DNS server can be based on other frameworks (i.e. Google's 8.8.8.8/8.8.4.4) but should be made to your tastes.
