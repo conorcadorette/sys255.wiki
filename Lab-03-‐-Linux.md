@@ -21,5 +21,6 @@ _**Message for professor:** As you still haven't graded the first or second assi
 * echo - This command is effectively a print command which repeats whatever you say to it back to you in the terminal. For example, if you type "echo Linux", the terminal would respond "Linux".
 * tail - This command displays the final part of the file, usually 10 lines. This can be used to look at recent entries on a large document without the need of scrolling all the way down to the bottom. This is especially useful in cases wherein there is no mouse functionality.
 
-**Source for neat commands**<br />
+**Source for neat commands**
+<br />
 GeeksforGeeks. “Linux Commands Cheat Sheet.” GeeksforGeeks, 14 July 2023, https://www.geeksforgeeks.org/linux-unix/linux-commands-cheat-sheet/. Accessed 13 Sept. 2026.
