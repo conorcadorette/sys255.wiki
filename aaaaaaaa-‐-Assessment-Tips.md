@@ -9,3 +9,8 @@
 * DNS records, refresh
 * VMs will be NUKED before class
 * SUBMIT ADDS PRIOR
+
+**Assessment Content**
+Due: Wed 3:45pm
+
+config firewall, domain controller, dhcp server, join a wks to dhcp
