@@ -9,6 +9,12 @@ To do this, I will refer back to the labs completed in class, alongside any note
 
 
 **Active Directory**<br/>
+Assuming we are using Active Directory still, my next step is to configure everything relating to Active Directory. For this, I'm going to consult the prior labs which focus on components of Active Directory and configure all the users, names, computers, groups, and group policies. I will set up the conor.cadorette, conor.cadorette-adm, alice, bob, and charlie accounts with the proper permissions according to the custom-desktop group and SYS255 OUI. I will also add all the computers to the domain and ensure that I am able to log in with user credentials on the computers which support it. Following the complete setup, I will then confirm that everything is fine and dandy before going on to the next step.
 
 **Finer details**<br/>
-After completing this, I will configure DHCP and anything miscellaneous that needs to be configured utilizing the DHCP server.
+After completing this, I will configure DHCP and anything miscellaneous that needs to be configured utilizing the DHCP server. I will do this primarily based upon the DHCP lab and any other nooks and crannies which I missed across any of the other labs. Following this setup, I will also try to change the IP from assigning statically to assigning dynamically on my workstation PC. Following the DHCP setup and any other miscellaneous quirks, I should be all set up.
+
+**Other important things to note**<br>
+* I should probably do a test run if I have the time this weekend to ensure that everything is working well with my plan.
+* The operating systems may slightly change so I should be prepared for that.
+* I should clear Tuesday's schedule for at least 2 hours after class to ensure I can complete this in one sitting.
