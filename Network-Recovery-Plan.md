@@ -1,0 +1,8 @@
+<img width="844" height="733" alt="image" src="https://github.com/user-attachments/assets/84e08506-c6b9-4d57-b07d-7bdd1b0b56c8" /><br/>
+Currently, at least as of the time I am writing this. This is the current view of my network along with all services/names and IPs. This beautiful network will be absolutely tarnished and demolished by the time I begin Tuesday's class and thus I need a plan to repair this.
+<br/><br/>
+
+**Starting off**<br/>
+Since everything is being burnt to the ground, it is necessary to even do the most basic of tasks. This includes recabling the network to ensure everything is connected, resolving the DNSs via the firewall and then the DNS server, as well as setting up the user accounts that are needed to be on the network (conor.cadorette, conor.cadorette-adm, alice, bob, charlie).
+
+To do this, I will refer back to the labs completed in class, alongside any notes that I may have taken to see any methods of doing these. Assumedly, the wiring will be the same, just connect the fw01-conor device to the WAN and LAN and everything else exclusively to my LAN, but I've heard that the operating systems may differ slightly which could provide an interesting challenge. I am going to assume (fully aware that this is desperation) that the other functions will be relatively similar in the setup of the devices. Once static IPs are configured for fw01-conor and wks01-conor, which I can do via nmtui, the Unix method, or Windows Control Panel, I will configure the firewall's settings for DNS forwarding, making my server go to Google's 8.8.8.8, using the GUI interface from the workstation's browser. 
