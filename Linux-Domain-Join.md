@@ -1,1 +1,3 @@
-placeholder
+One of the most crucial parts of setting up a network is being able to successfully link everything to the domain in order to have one centralized management system. While this is relatively straight forward for Windows devices (assuming Active Directory is the domain management software being used), it may be confusing to understand how to link Linux based services to the domain. It is highly unrealistic to have an entirely Windows-based domain environment and as such it is important to know how to add a Linux server to the domain.
+
+**Step 1**
