@@ -1,0 +1,1 @@
+* Set up blogging service on Linux box blog01.
