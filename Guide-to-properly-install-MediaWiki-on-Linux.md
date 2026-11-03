@@ -31,13 +31,13 @@
 <br />**Inside nano**
 <VirtualHost *:80>
 
-ServerName dev.domainhere.info
-ServerAlias dev.domainhere.info
-ServerAdmin admin@dev.domainhere.info
+ServerName blog01-conor.conor.local
+ServerAlias blog01-conor.conor.local
+ServerAdmin conor.cadorette-adm@conor.local
 DocumentRoot /var/www/mediawiki
 
-ErrorLog /var/log/httpd/dev.domainhere.info_error.log
-CustomLog /var/log/httpd/dev.domainhere.info_access.log combined
+ErrorLog /var/log/httpd/blog01-conor.conor.local_error.log
+CustomLog /var/log/httpd/blog01-conor.conor.local_access.log combined
 
 <Directory /var/www/mediawiki/>
 Options FollowSymlinks
