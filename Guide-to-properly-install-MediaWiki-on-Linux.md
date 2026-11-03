@@ -42,12 +42,14 @@ CustomLog /var/log/httpd/blog01-conor.conor.local_access.log combined<br>
 <Directory /var/www/mediawiki/><br>
 Options FollowSymlinks<br>
 AllowOverride All<br>
-Require all granted<br>
+Require all granted<br />
 </Directory>
 
 </VirtualHost>
 <br />
+
 **Back out**
+
 28) sudo apachectl configtest
 29) sudo systemctl restart httpd
 <br />**On AD02 server**
