@@ -12,8 +12,7 @@
 11) sudo firewall-cmd --add-service=https --permanent
 12) sudo firewall-cmd --reload
 13) sudo firewall-cmd --list-all
-14) sudo mariadb-secure-installation 
-    a. Press Y for everything
+14) sudo mariadb-secure-installation <br> a. Press Y for everything
 15) sudo mariadb -u root -p
 <br />**Once in the MariaDB command line area**
 16) CREATE DATABASE mediawikidb;
