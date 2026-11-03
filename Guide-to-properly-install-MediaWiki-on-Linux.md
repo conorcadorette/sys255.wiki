@@ -31,18 +31,18 @@
 <br />**Inside nano**
 <VirtualHost *:80>
 
-ServerName blog01-conor.conor.local
-ServerAlias blog01-conor.conor.local
-ServerAdmin conor.cadorette-adm@conor.local
-DocumentRoot /var/www/mediawiki
+ServerName blog01-conor.conor.local<br>
+ServerAlias blog01-conor.conor.local<br>
+ServerAdmin conor.cadorette-adm@conor.local<br>
+DocumentRoot /var/www/mediawiki<br>
 
-ErrorLog /var/log/httpd/blog01-conor.conor.local_error.log
-CustomLog /var/log/httpd/blog01-conor.conor.local_access.log combined
+ErrorLog /var/log/httpd/blog01-conor.conor.local_error.log<br>
+CustomLog /var/log/httpd/blog01-conor.conor.local_access.log combined<br>
 
-<Directory /var/www/mediawiki/>
-Options FollowSymlinks
-AllowOverride All
-Require all granted
+<Directory /var/www/mediawiki/><br>
+Options FollowSymlinks<br>
+AllowOverride All<br>
+Require all granted<br>
 </Directory>
 
 </VirtualHost>
