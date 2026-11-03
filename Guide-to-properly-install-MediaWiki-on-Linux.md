@@ -1,5 +1,5 @@
 1) Set up Linux server how you normally would (nmtui, SSH security, etc)
-<br>**The next steps are commands to be run on blog01**
+<br />**The next steps are commands to be run on blog01**
 2) sudo dnf install epel-release dnf-utils http://rpms.remirepo.net/enterprise/remi-release-9.rpm
 3) sudo dnf module reset php
 4) sudo dnf module enable php:remi-8.1
@@ -13,15 +13,15 @@
 12) sudo firewall-cmd --reload
 13) sudo firewall-cmd --list-all
 14) sudo mariadb-secure-installation 
-  a) Press Y for everything
+    a. Press Y for everything
 15) sudo mariadb -u root -p
-<br>**Once in the MariaDB command line area**
+<br />**Once in the MariaDB command line area**
 16) CREATE DATABASE mediawikidb;
 17) GRANT ALL PRIVILEGES ON mediawikidb.* TO 'wikiuser'@'localhost' IDENTIFIED BY 'p4ssw0rd' WITH GRANT OPTION;
 18) FLUSH PRIVILEGES;
 19) SHOW GRANTS FOR 'wikiuser'@'localhost';
 20) quit
-<br>**Back to regular Linux terminal**
+<br />**Back to regular Linux terminal**
 21) cd /var/www/
 22) wget https://releases.wikimedia.org/mediawiki/1.41/mediawiki-1.41.0.tar.gz
 23) tar -zxpvf mediawiki-1.41.0.tar.gz
@@ -29,7 +29,7 @@
 25) sudo chown -R apache:apache /var/www/mediawiki
 26) sudo restorecon -FR /var/www/mediawiki/
 27) sudo nano /etc/httpd/conf.d/mediawiki.conf
-<br>**Inside nano**
+<br />**Inside nano**
 <VirtualHost *:80>
 
 ServerName dev.domainhere.info
@@ -47,21 +47,21 @@ Require all granted
 </Directory>
 
 </VirtualHost>
-<br>**Back out**
+<br />**Back out**
 28) sudo apachectl configtest
 29) sudo systemctl restart httpd
-<br>**On AD02 server**
+<br />**On AD02 server**
 30) Type blog01-conor.conor.local into Firefox
 31) Click set up wiki link
 32) Click through until you reach LocalSettings.php, make sure to note password and make the wiki public.
 33) Download the LocalSettings.php file
 34) Enter in the following command on ad02: scp [FILE PATH FOR LOCALSETTINGS.PHP] [HOME DIRECTORY FOR CONOR ON BLOG01]
-<br>**Back to Linux box**
+<br />**Back to Linux box**
 35) Verify success by catting the file transferred over
 36) mv LocalSettings.php /var/www/mediawiki
 37) sudo chown apache:apache /var/www/mediawiki/LocalSettings.php
 38) restorecon -r /var/www/mediawiki
-<br>**Final Step**
+<br />**Final Step**
 39) Modify to your heart's content per the assignment
 
 If there any issues, refer to the sources below
