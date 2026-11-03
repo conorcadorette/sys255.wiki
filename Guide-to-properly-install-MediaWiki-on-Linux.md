@@ -28,7 +28,7 @@
 25) sudo chown -R apache:apache /var/www/mediawiki
 26) sudo restorecon -FR /var/www/mediawiki/
 27) sudo nano /etc/httpd/conf.d/mediawiki.conf
-<br />**Inside nano**
+<br />**Inside nano**<br>
 <VirtualHost *:80>
 
 ServerName blog01-conor.conor.local<br>
@@ -46,8 +46,8 @@ Require all granted<br>
 </Directory>
 
 </VirtualHost>
-<br />**Back out**
-
+<br />
+**Back out**
 28) sudo apachectl configtest
 29) sudo systemctl restart httpd
 <br />**On AD02 server**
