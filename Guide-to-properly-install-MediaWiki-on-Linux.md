@@ -47,6 +47,7 @@ Require all granted<br>
 
 </VirtualHost>
 <br />**Back out**
+
 28) sudo apachectl configtest
 29) sudo systemctl restart httpd
 <br />**On AD02 server**
